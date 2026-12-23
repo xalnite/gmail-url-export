@@ -3,8 +3,8 @@ const HEADER = ['Message-ID', 'Date', 'From', 'To', 'Subject', 'URL'];
 /** Adds a custom menu to the bound spreadsheet when it is opened. */
 function onOpen() {
     SpreadsheetApp.getUi()
-        .createMenu('URL Export')
-        .addItem('Export labeled messages', 'exportLabeledMessageUrls')
+        .createMenu(t_('menuTitle'))
+        .addItem(t_('menuExport'), 'exportLabeledMessageUrls')
         .addToUi();
 }
 
