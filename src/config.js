@@ -9,3 +9,6 @@ const TARGET_LABEL = 'xurls';
  * The label is quoted so that names containing spaces also work.
  */
 const SEARCH_QUERY = `label:"${TARGET_LABEL}"`;
+
+/** Name of the sheet that receives the exported rows. */
+const SHEET_NAME = 'urls';
