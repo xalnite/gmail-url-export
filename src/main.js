@@ -1,5 +1,13 @@
 const HEADER = ['Message-ID', 'Date', 'From', 'To', 'Subject', 'URL'];
 
+/** Adds a custom menu to the bound spreadsheet when it is opened. */
+function onOpen() {
+    SpreadsheetApp.getUi()
+        .createMenu('URL Export')
+        .addItem('Export labeled messages', 'exportLabeledMessageUrls')
+        .addToUi();
+}
+
 /**
  * Appends one row per URL found in the labeled Gmail messages.
  * Messages already recorded in the sheet (matched by message ID) are skipped.
